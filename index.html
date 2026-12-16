@@ -119,89 +119,11 @@ Drawing from personal experience, recovery communities, and years of reflection,
 
 </main>
 
-<footer>
 
-<div class="footer-container">
-
-<h3>
-The Substitute
-</h3>
-
-<p class="footer-subtitle">
-Looking Beyond Addiction to Discover What Is Really Missing
-</p>
-
-<div class="footer-links">
-
-<a href="index.html">
-Home
-</a>
-|
-<a href="introduction.html">
-Introduction
-</a>
-|
-<a href="contents.html">
-Contents
-</a>
-
-</div>
-
-<hr class="footer-divider">
-
-<h3>
-The Substitute Series
-</h3>
-
-<div class="footer-links">
-
-<a href="index.html">
-The Substitute
-</a>
-|
-<a href="../the-sub-2/index.html">
-The Substitute II
-</a>
-|
-<a href="../the-sub-3/index.html">
-The Substitute: Beyond the Substitute
-</a>
-
-</div>
-
-<div class="donation-buttons">
-
-<a
-href="https://cash.app/$brad1gabe"
-target="_blank"
-rel="noopener noreferrer"
-class="donate-btn">
-
-Cash App
-
-</a>
-
-<a
-href="https://paypal.me/brad1god"
-target="_blank"
-rel="noopener noreferrer"
-class="donate-btn">
-
-PayPal
-
-</a>
-
-</div>
-
-<hr class="footer-divider">
-
-<p>
-© 2026 Bradley Hobbs
-</p>
-
-</div>
-
-</footer>
+<div id="site-footer"></div>
+<script>
+fetch("footer.html",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Footer unavailable");return r.text();}).then(html=>{document.getElementById("site-footer").innerHTML=html;}).catch(()=>{document.getElementById("site-footer").textContent="Bradley Hobbs";});
+</script>
 </body>
 
 </html>
