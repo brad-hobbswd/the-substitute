@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact Bradley Hobbs about The Substitute series.">
+<meta name="theme-color" content="#050b12">
+<title>Contact | The Substitute Series | Bradley Hobbs</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.contact-page{max-width:1000px;margin:0 auto;padding:clamp(38px,7vw,76px) 24px 70px}
+.contact-intro{background:linear-gradient(180deg,var(--surface),#141d27);border:1px solid rgba(212,166,58,.2);border-radius:20px;padding:clamp(30px,6vw,58px);text-align:center;margin-bottom:28px;box-shadow:var(--shadow)}
+.contact-kicker{color:var(--forest-light);font-size:.75rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:16px}
+.contact-intro h1{font-family:"Cinzel",Georgia,serif;font-size:clamp(2.3rem,6vw,4rem);line-height:1.15;color:var(--gold);margin-bottom:20px}
+.contact-intro p{max-width:760px;margin:auto;color:var(--text-muted);font-size:1.06rem}
+.contact-card{max-width:760px;margin:auto;padding:clamp(28px,5vw,48px);border-radius:18px;background:linear-gradient(180deg,var(--surface),#141d27);border:1px solid rgba(212,166,58,.2);text-align:center}
+.contact-card h2{font-family:"Cinzel",Georgia,serif;color:var(--gold);font-size:clamp(1.5rem,3vw,2rem);margin-bottom:16px}
+.contact-card p{max-width:640px;margin:0 auto 18px;color:var(--text-muted)}
+.contact-email{display:inline-block;padding:14px 24px;background:linear-gradient(135deg,var(--gold),var(--sunrise));color:#080d12;border-radius:10px;font-weight:700;overflow-wrap:anywhere;box-shadow:0 5px 15px rgba(212,166,58,.2)}
+.contact-email:hover{color:#080d12;background:linear-gradient(135deg,var(--gold-light),var(--sunrise-light));transform:translateY(-2px)}
+.contact-note{font-size:.92rem;margin-top:18px!important}
+.contact-signature{text-align:center;color:var(--gold);margin:30px auto 0;font-family:Georgia,serif}
+@media(max-width:600px){.contact-page{width:100%;padding-left:16px;padding-right:16px}.contact-intro,.contact-card{border-radius:15px}.contact-intro p,.contact-card p{font-size:1rem}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="introduction.html">Introduction</a>
+<a href="content.html">Chapters</a>
+<a href="contact.html" aria-current="page">Contact</a>
+</nav></header>
+<main class="contact-page">
+<section class="contact-intro">
+<div class="contact-kicker">The Substitute Series · Reader Correspondence</div>
+<h1>Contact Bradley Hobbs</h1>
+<p>Thank you for engaging with <em>The Substitute</em> and its exploration of addiction, recovery, family pain, emotional wounds, and the deeper needs beneath addictive behaviors. Thoughtful questions, reader reflections, and messages about the series are welcome.</p>
+</section>
+<section class="contact-card" aria-labelledby="contact-heading">
+<h2 id="contact-heading">Send a Message</h2>
+<p>For reader correspondence, questions, or messages concerning The Substitute Series, please contact Bradley through the author email below.</p>
+<a class="contact-email" href="mailto:authors.page@icloud.com?subject=The%20Substitute%20Series">authors.page@icloud.com</a>
+<p class="contact-note">Please include “The Substitute Series” in your subject line so your message can be identified easily.</p>
+</section>
+<p class="contact-signature">Bradley Hobbs · Author</p>
+</main>
+<div id="site-footer"></div>
+<script>fetch("footer.html",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Footer unavailable");return r.text()}).then(h=>document.getElementById("site-footer").innerHTML=h).catch(()=>{});</script>
+</body>
+</html>
